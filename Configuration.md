@@ -15,7 +15,7 @@ the description of the application. This shows up on the front page under the ti
 ### defaults
 At this point defaults are just used for the default taxonomy.
 ### Example
-``<application>`
+`<application>`
  `<!-- base path of the application -->`
  `<siteRootURL>/gte20/</siteRootURL>`
  `<!-- base path of the cdn -->`
@@ -35,4 +35,4 @@ At this point defaults are just used for the default taxonomy.
     `<taxonomy-path>/gospel-topical-explorer-v2/taxonomies/</taxonomy-path>`
  `</defaults>`
 
-`</application>``
+`</application>`
