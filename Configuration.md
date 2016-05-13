@@ -1,4 +1,4 @@
-# configuration
+# Configuration
 ## Application
 There are several different elements in the application.xml that allow the application to be configured. This document is located at /roxy/data/configuration.
 ### siteRootURL
