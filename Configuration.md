@@ -36,3 +36,6 @@ At this point defaults are just used for the default taxonomy.
  `</defaults>`
 
 `</application>`
+
+## Menu
+The Menu is driven by the Menu.xml file located at /roxy/data/configuration
